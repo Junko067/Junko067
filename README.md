@@ -1,16 +1,24 @@
-## Hi there 👋
+# 🪐 Hola, soy Jana <3
 
-<!--
-**Junko067/Junko067** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left">
+  <img src="https://img.shields.io/badge/Desarrolladora-Web-8ecae6?style=flat-square&logoColor=white" alt="Rol">
+  <img src="https://img.shields.io/badge/En%20Remoto-Disponible-8ecae6?style=flat-square" alt="Disponibilidad">
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ✨ Sobre mí
+
+Disfruto muchísimo creando cosas nuevas, programando y dando vida a todo tipo de proyectos. Para mí, el desarrollo de software es la oportunidad perfecta para transformar ideas en soluciones reales, limpias y funcionales.
+
+---
+
+### 🛠️ Tecnologías & Herramientas
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,kotlin,php,java,git,vscode&theme=light" />
+  </a>
+</p>
+
+---
